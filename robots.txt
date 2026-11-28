@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /login/
+Disallow: /register/
+Disallow: /profile/
+Sitemap: https://sp-exam-bd.netlify.app/sitemap.xml

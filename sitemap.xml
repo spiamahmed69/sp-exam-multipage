@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://sp-exam-bd.netlify.app/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://sp-exam-bd.netlify.app/about/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sp-exam-bd.netlify.app/features/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sp-exam-bd.netlify.app/exams/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sp-exam-bd.netlify.app/exams/chemistry-1st-paper/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sp-exam-bd.netlify.app/exams/chemistry-2nd-paper/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sp-exam-bd.netlify.app/exam-portal/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sp-exam-bd.netlify.app/results/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sp-exam-bd.netlify.app/leaderboard/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sp-exam-bd.netlify.app/contact/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sp-exam-bd.netlify.app/developer/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sp-exam-bd.netlify.app/privacy/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sp-exam-bd.netlify.app/terms/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+</urlset>
